@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  background: radial-gradient(at 20% 30%, #4f7cff 0px, transparent 50%),
+    radial-gradient(at 80% 20%, #b14bff 0px, transparent 50%),
+    radial-gradient(at 75% 75%, #ff5a6e 0px, transparent 50%),
+    radial-gradient(at 30% 80%, #6a4bff 0px, transparent 50%),
+    #3b5bff;
+  min-height: 100vh;
+}
